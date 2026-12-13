@@ -1,0 +1,4 @@
+Model,MAE (USD),RMSE (USD),MAPE (%),Perbaikan MAE vs baseline (%)
+Baseline naif (rata-rata bulan ini),6.66,9.18,9.59,0.0
+Ridge regression,5.42,7.97,7.46,18.6
+Gradient Boosting,5.6,8.18,7.63,15.9
